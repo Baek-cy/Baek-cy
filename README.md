@@ -73,3 +73,5 @@
 </div>
 
 <img src="./assets/footer.svg" width="100%"/>
+
+<div align="center"><sub>Made with <a href="https://claude.ai">Claude</a> · Claude로 제작</sub></div>
