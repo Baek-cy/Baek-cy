@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b5876,100:4e4376&height=180&section=header&text=Baek%20ChanYeong&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20%26%20App%20Developer&descAlignY=56&descSize=16" width="100%"/>
+<img src="./assets/header.svg" width="100%" alt="Baek ChanYeong - Backend & App Developer"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=500&size=18&pause=1200&color=4E4376&center=true&vCenter=true&width=480&lines=Hi+there%2C+I'm+ChanYeong+%F0%9F%91%8B;Aspiring+Java+Backend+Developer;Learning+fast+with+AI" alt="Typing SVG" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+KR&weight=500&size=18&pause=1200&color=4E4376&center=true&vCenter=true&width=480&lines=Hi+there%2C+I'm+ChanYeong+%F0%9F%91%8B;Aspiring+Java+Backend+Developer;Learning+fast+with+AI" alt="Typing SVG" />
 
 [![Email](https://img.shields.io/badge/Email-baekcy9%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:baekcy9@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Baek--cy-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Baek-cy)
@@ -72,4 +72,4 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4e4376,100:2b5876&height=90&section=footer" width="100%"/>
+<img src="./assets/footer.svg" width="100%"/>
