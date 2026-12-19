@@ -74,4 +74,4 @@
 
 <img src="./assets/footer.svg" width="100%"/>
 
-<div align="center"><sub>Made with <a href="https://claude.ai">Claude</a> · Claude로 제작</sub></div>
+<div align="center"><sub>Made by <a href="https://github.com/Baek-cy">Baek-cy</a> with <a href="https://claude.ai">Claude</a> · Baek-cy와 Claude가 함께 제작</sub></div>
